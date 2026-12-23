@@ -1,38 +1,38 @@
 {
-  "versionCode": 28,
-  "versionName": "1.8.14",
+  "versionCode": 29,
+  "versionName": "1.8.15",
   "minSdk": 21,
-  "apk": "076one-v1.8.14.apk",
-  "url": "https://github.com/076one/076one-vpn/releases/download/v1.8.14/076one-v1.8.14.apk",
-  "size": 98424813,
-  "sha256": "adf250a43631e388deadbce851c6631e0ee51238736c0153bc346e09b831304e",
+  "apk": "076one-v1.8.15.apk",
+  "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.15.apk",
+  "size": 97691629,
+  "sha256": "0af0b4e079cc9003271004ab91f2e3185f1ed761b72d40f0d96542e625d8f96b",
   "signerSha256": "ec956e98caa16d80234dcb3f1e9b8b66fa9e14f8a78f71702142ad0024116ee8",
   "apks": [
     {
       "abi": "universal",
-      "apk": "076one-v1.8.14.apk",
-      "url": "https://github.com/076one/076one-vpn/releases/download/v1.8.14/076one-v1.8.14.apk",
-      "size": 98424813,
-      "sha256": "adf250a43631e388deadbce851c6631e0ee51238736c0153bc346e09b831304e"
+      "apk": "076one-v1.8.15.apk",
+      "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.15.apk",
+      "size": 97691629,
+      "sha256": "0af0b4e079cc9003271004ab91f2e3185f1ed761b72d40f0d96542e625d8f96b"
     },
     {
       "abi": "arm64-v8a",
-      "apk": "076one-v1.8.14-arm64-v8a.apk",
-      "url": "https://github.com/076one/076one-vpn/releases/download/v1.8.14/076one-v1.8.14-arm64-v8a.apk",
-      "size": 50214527,
-      "sha256": "e0ec7417b850a20efde703d8412f94548b4e7aa503424d55cc23795012ef1673"
+      "apk": "076one-v1.8.15-arm64-v8a.apk",
+      "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.15-arm64-v8a.apk",
+      "size": 49997439,
+      "sha256": "fa10e9edc0ce63475a2d0229be3e0e2910e75333a4985e19b8204221622de595"
     },
     {
       "abi": "armeabi-v7a",
-      "apk": "076one-v1.8.14-armeabi-v7a.apk",
-      "url": "https://github.com/076one/076one-vpn/releases/download/v1.8.14/076one-v1.8.14-armeabi-v7a.apk",
-      "size": 49550985,
-      "sha256": "55d44cd584ad899748680e0c6a1753df1374be60913b92c0e685c3f7154b94c5"
+      "apk": "076one-v1.8.15-armeabi-v7a.apk",
+      "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.15-armeabi-v7a.apk",
+      "size": 49043081,
+      "sha256": "8690d8a62fb8a3e8c188613cb5f7d9d78dfabd816fb14926726d5fbe3f700284"
     }
   ],
   "notes": {
-    "fa": "۱.۸.۱۴: پل: تا ۳۰۰۰ پروکسی، تست سریع‌تر (۱۵۰ هم‌زمان، تازه‌ها اول، توقف زودهنگام)، منابع بیشتر + صفحه‌های وب فهرست پروکسی، انتخاب خودکار سریع‌ترین پل و تعویض فوری، «حذف پروکسی‌های از کار افتاده»، فهرست پل در بخش جدا. کانفیگ: socks/http، چند لینک اشتراک + منابع عمومی GitHub (تا ۳۰۰۰، تست ۳۲ هم‌زمان)، «پاک کردن غیرفعال‌ها»، منوی کپی/انتخاب/حذف، «اتصال با سایفون». Aether نسخهٔ ۲.۵.۰ برای arm64 و گوشی‌های ۳۲ بیتی، پروتکل «خودکار» و اتصال سریع‌تر، SNI قابل به‌روزرسانی و تست روی هر شبکه. وارپ+: اسکن سریع موازی endpoint و به خاطر سپردن برای هر شبکه، پیشنهاد «کانفیگ» وقتی UDP بسته است. Firefox: سهمیهٔ زنده.",
-    "en": "1.8.14: Bridge: up to 3000 proxies, faster test (150 at a time, fresh first, early stop), more sources incl. proxy-list web pages, automatic fastest bridge with instant failover, \"Remove dead proxies\", proxy list in its own section. Config: socks/http links, several subscriptions + public GitHub sources (up to 3000, 32 tests at a time), \"Remove inactive\", copy/select/delete menu, \"Connect with Psiphon\". Aether 2.5.0 for arm64 and 32-bit phones, \"Auto\" protocol and faster connect, updatable SNI list tested per network. WARP+: fast parallel endpoint scan remembered per network, offers \"Config\" when UDP is blocked. Firefox: live quota.",
-    "zh": "1.8.14：桥接：最多 3000 个代理，测试更快（同时 150 个、新代理优先、提前结束），更多来源（含代理列表网页），自动选择最快桥接并即时切换，“删除失效代理”，代理列表独立区域。配置：支持 socks/http 链接、多个订阅 + GitHub 公共来源（最多 3000 个，同时测试 32 个）、“清除不可用”、复制/选择/删除菜单、“通过 Psiphon 连接”。Aether 2.5.0 支持 arm64 和 32 位手机，“自动”协议、连接更快，SNI 列表可更新并按网络测试。WARP+：快速并行扫描端点并按网络记住，UDP 被屏蔽时提议改用“配置”。Firefox：实时流量额度。"
+    "fa": "۱.۸.۱۵: رفع کرش صفحهٔ کانفیگ و پنجره‌های چسباندن. کانفیگ: لینک‌های WireGuard و Hysteria2، برچسب «کانفیگ» وقتی سایفون خاموش است. وارپ+ هنگام عوض کردن حالت دیگر شروع نمی‌شود. Firefox: سهمیهٔ واقعی از سرور Mozilla هر ۱۰ دقیقه. Aether: وسط اسکنِ در حال پیشرفت بسته نمی‌شود و پس از قطع داده، دروازه‌ها را تازه اسکن می‌کند. پل: بررسی سریع پل‌های برتر پیش از اتصال، تعویض پس از ۵ ثانیه، انتخاب بر اساس سرعت، تست همهٔ پروکسی‌های دانلودشده با شمارندهٔ تست‌شده/کل و ادامهٔ تست در پس‌زمینه. اعداد در متن فارسی درست نمایش داده می‌شوند، زمان گزارش‌ها به وقت گوشی. به‌روزرسانی‌های بعدی فقط تغییرات را دانلود می‌کنند.",
+    "en": "1.8.15: fixes the crash on the Config screen and paste dialogs. Config: WireGuard and Hysteria2 links; shows \"Config\" when Psiphon is off. WARP+ no longer starts while switching modes. Firefox: real quota from the Mozilla server every 10 min. Aether: not stopped while its scan is making progress; rescans gateways after a no-data stall. Bridge: quick check of the top bridges before connecting, switch after 5 s, pick by measured speed, tests every downloaded proxy with a tested/total counter and keeps testing in the background. Numbers display correctly in Persian text; log times in phone time. Later updates download only the changes.",
+    "zh": "1.8.15：修复配置页面和粘贴对话框崩溃。配置：支持 WireGuard 和 Hysteria2 链接；关闭 Psiphon 时显示“配置”。切换模式时不再启动 WARP+。Firefox：每 10 分钟从 Mozilla 服务器获取真实流量额度。Aether：扫描有进展时不会被中止；无数据后重新扫描网关。桥接：连接前快速检查最佳桥接，5 秒后切换，按实测速度选择，测试所有下载的代理并显示已测试/总数，后台继续测试。波斯语文本中数字显示正确；日志时间使用手机时间。以后的更新只下载更改部分。"
   }
 }
