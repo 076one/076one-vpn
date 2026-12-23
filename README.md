@@ -1,13 +1,44 @@
-# 076one VPN (Android)
+# 076one VPN — فیلترشکن رایگان و متن‌باز اندروید
 
-**Download v1.8.8** (versionCode 22, Android 5.0+):
-- [arm64-v8a (most phones)](https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.8-arm64-v8a.apk)
-- [armeabi-v7a (older 32-bit phones)](https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.8-armeabi-v7a.apk)
-- [universal (both)](https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.8.apk)
+<p align="center"><b>Free, open-source Android VPN for heavily filtered networks</b><br>
+WARP MASQUE · Aether · Firefox (Mozilla) · Psiphon · Xray configs · Proxy bridges · WARP+<br>
+<a href="https://github.com/076one/076one-vpn/releases/latest">Download latest release</a></p>
 
-SHA-256 files are next to each APK in `release/`; `release/latest.json` feeds the in-app updater. Signing certificate SHA-256: `ec956e98caa16d80234dcb3f1e9b8b66fa9e14f8a78f71702142ad0024116ee8`.
+## دانلود / Download — v1.8.14
 
-Licences of bundled components: psiphon-tunnel-core and libfpn GPL-3.0, Aether AGPL-3.0, Xray-core MPL-2.0, warp-plus MIT, Cinzel OFL — see `android/assets/licenses/`.
+| فایل / File | برای / For | SHA-256 |
+|---|---|---|
+| [076one-v1.8.14-arm64-v8a.apk](https://github.com/076one/076one-vpn/releases/download/v1.8.14/076one-v1.8.14-arm64-v8a.apk) | بیشتر گوشی‌ها / most phones (64-bit) | `e0ec7417b850a20efde703d8412f94548b4e7aa503424d55cc23795012ef1673` |
+| [076one-v1.8.14-armeabi-v7a.apk](https://github.com/076one/076one-vpn/releases/download/v1.8.14/076one-v1.8.14-armeabi-v7a.apk) | گوشی‌های قدیمی ۳۲ بیتی / older 32-bit phones | `55d44cd584ad899748680e0c6a1753df1374be60913b92c0e685c3f7154b94c5` |
+| [076one-v1.8.14.apk](https://github.com/076one/076one-vpn/releases/download/v1.8.14/076one-v1.8.14.apk) | همه / universal | `adf250a43631e388deadbce851c6631e0ee51238736c0153bc346e09b831304e` |
+
+Android 5.0+ · in-app updater (`release/latest.json`) · signing certificate SHA-256 `ec956e98caa16d80234dcb3f1e9b8b66fa9e14f8a78f71702142ad0024116ee8`.
+All versions: [Releases](https://github.com/076one/076one-vpn/releases).
+
+## چرا 076one؟
+
+076one یک فیلترشکن رایگان، بدون تبلیغ و متن‌باز برای اندروید است که چند روش اتصال را در یک برنامه جمع کرده و خودش بهترین را روی اینترنت شما پیدا می‌کند:
+
+- **Aether (WARP MASQUE)** روی HTTP/2 و HTTP/3، با پروتکل «خودکار»، فهرست SNI قابل به‌روزرسانی و تست‌شده روی هر شبکه، و اتصال سریع با به خاطر سپردن بهترین تنظیم هر شبکه. حالا روی گوشی‌های ۳۲ بیتی هم.
+- **Firefox (Mozilla)**: ورود با حساب موزیلا، اتصال در چند ثانیه، نمایش زندهٔ سهمیه.
+- **کانفیگ + سایفون**: VLESS، VMess، Trojan، Shadowsocks، SOCKS و HTTP؛ چند لینک اشتراک و منابع عمومی (تا ۳۰۰۰ کانفیگ، تست ۳۲تایی هم‌زمان)؛ اتصال مستقیم یا «اتصال با سایفون».
+- **پل (پروکسی)**: تا ۳۰۰۰ پروکسی از ده‌ها منبع و سایت، تست سریع ۱۵۰تایی، انتخاب خودکار سریع‌ترین پل و تعویض فوری، حذف پروکسی‌های از کار افتاده.
+- **وارپ+ (warp-plus)**: اسکن سریع و موازی endpoint، به خاطر سپردن endpoint هر شبکه، و پیشنهاد روش دیگر وقتی UDP بسته است.
+- کاشی تنظیمات سریع (Quick Settings)، رابط فارسی راست‌به‌چپ، انگلیسی و چینی، به‌روزرسانی از درون برنامه.
+
+## Why 076one?
+
+A free, ad-free, open-source Android VPN that bundles several censorship-resistant transports and picks the one that works on your network:
+
+- **Aether / Cloudflare WARP over MASQUE** (CONNECT-IP, RFC 9484) on HTTP/2 and HTTP/3 with an "Auto" protocol, an updatable SNI list ranked per network, and fast reconnects. Now on 32-bit phones too.
+- **Firefox (Mozilla) VPN mode** with live quota.
+- **Xray configs + Psiphon**: VLESS, VMess, Trojan, Shadowsocks, SOCKS, HTTP; multiple subscriptions and public sources (up to 3000, 32 parallel tests); direct or chained through Psiphon.
+- **Proxy bridges**: up to 3000 public proxies from dozens of lists and web pages, 150-way fast testing, automatic fastest bridge with instant failover.
+- **WARP+ (warp-plus)** with fast parallel endpoint scanning remembered per network.
+- Quick Settings tile, Persian RTL UI with English and Chinese, in-app updates.
+
+## مجوزها / Licences
+psiphon-tunnel-core and libfpn GPL-3.0, Aether AGPL-3.0, Xray-core MPL-2.0, warp-plus MIT, Cinzel OFL — see `android/assets/licenses/`.
 Build: `KS_PASS=... ./build.sh` with your own keystore at `android/o76one-release.jks` (not included).
 
 ---

@@ -1,0 +1,21 @@
+# 076one SNI list for Aether / MASQUE (one name per line). The app downloads this file
+# («به‌روزرسانی») and falls back to its built-in list when GitHub is unreachable.
+www.speedtest.net
+consumer-masque.cloudflareclient.com
+www.digikala.com
+www.aparat.com
+snapp.ir
+divar.ir
+cdn.jsdelivr.net
+www.cloudflare.com
+zula.ir
+rubika.ir
+eitaa.com
+web.bale.ai
+www.irancell.ir
+mci.ir
+www.shaparak.ir
+torob.com
+www.namasha.com
+speed.cloudflare.com
+one.one.one.one
