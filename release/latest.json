@@ -1,79 +1,38 @@
 {
-  "versionCode": 31,
-  "versionName": "1.8.17",
+  "versionCode": 27,
+  "versionName": "1.8.13",
   "minSdk": 21,
-  "apk": "076one-v1.8.17.apk",
-  "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.17.apk",
-  "size": 97712109,
-  "sha256": "a0a1dbee791d53dac9ae56539011f16750dcd743b4d380eaf0c3360b8d52e9c2",
+  "apk": "076one-v1.8.13.apk",
+  "url": "https://github.com/076one/076one-vpn/releases/download/v1.8.13/076one-v1.8.13.apk",
+  "size": 89384867,
+  "sha256": "af1ce1df2cc9f0ccf1b0319a17cfb47c0318f2ac9bd27d4e32a6ec4f0911e687",
   "signerSha256": "ec956e98caa16d80234dcb3f1e9b8b66fa9e14f8a78f71702142ad0024116ee8",
   "apks": [
     {
       "abi": "universal",
-      "apk": "076one-v1.8.17.apk",
-      "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.17.apk",
-      "size": 97712109,
-      "sha256": "a0a1dbee791d53dac9ae56539011f16750dcd743b4d380eaf0c3360b8d52e9c2",
-      "patches": [
-        {
-          "fromSha256": "2beead369ef0be3909110a7d8344014de9ce9b7c7ec7f01a55d8e87215e402af",
-          "from": "076one-v1.8.16.apk",
-          "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.16-universal-to-v1.8.17-universal.o76p",
-          "size": 20878776,
-          "sha256": "bc5413dd021442a062fde8cfc3824e52381d377f0c109e3563ac036ccd2ebf40"
-        }
-      ]
+      "apk": "076one-v1.8.13.apk",
+      "url": "https://github.com/076one/076one-vpn/releases/download/v1.8.13/076one-v1.8.13.apk",
+      "size": 89384867,
+      "sha256": "af1ce1df2cc9f0ccf1b0319a17cfb47c0318f2ac9bd27d4e32a6ec4f0911e687"
     },
     {
       "abi": "arm64-v8a",
-      "apk": "076one-v1.8.17-arm64-v8a.apk",
-      "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.17-arm64-v8a.apk",
-      "size": 50013823,
-      "sha256": "88d0c687fb72dc800e20f76bbf3cfade9dd864c9056e32ce04e94b0cd2ad63da",
-      "patches": [
-        {
-          "fromSha256": "045df102331d20d369b096cab1954c266aa761750013245518449bbef4f2e36f",
-          "from": "076one-v1.8.16-arm64-v8a.apk",
-          "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.16-arm64-v8a-to-v1.8.17-arm64-v8a.o76p",
-          "size": 10760666,
-          "sha256": "296bb0526d0025e4ad2a123662e7a90f5b6230e75c6635d90b16aaddc69f7bc3"
-        },
-        {
-          "fromSha256": "2beead369ef0be3909110a7d8344014de9ce9b7c7ec7f01a55d8e87215e402af",
-          "from": "076one-v1.8.16.apk",
-          "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.16-universal-to-v1.8.17-arm64-v8a.o76p",
-          "size": 10760666,
-          "sha256": "296bb0526d0025e4ad2a123662e7a90f5b6230e75c6635d90b16aaddc69f7bc3"
-        }
-      ]
+      "apk": "076one-v1.8.13-arm64-v8a.apk",
+      "url": "https://github.com/076one/076one-vpn/releases/download/v1.8.13/076one-v1.8.13-arm64-v8a.apk",
+      "size": 49960575,
+      "sha256": "d59f8f2cd1ba95f50411f4b3e04f036517828bff175719dc0ca5c40bb8537883"
     },
     {
       "abi": "armeabi-v7a",
-      "apk": "076one-v1.8.17-armeabi-v7a.apk",
-      "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.17-armeabi-v7a.apk",
-      "size": 49059465,
-      "sha256": "8960e686a4c82a9b99b53674a9ba56390d38097aae13dcbc31d6f71b2829994e",
-      "patches": [
-        {
-          "fromSha256": "b468deecefe59565dc09e2a720be0018f45199dabe4c15e992a54444a0176a52",
-          "from": "076one-v1.8.16-armeabi-v7a.apk",
-          "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.16-armeabi-v7a-to-v1.8.17-armeabi-v7a.o76p",
-          "size": 10332736,
-          "sha256": "76c590788e43d864a988ae8e48cf3ab119a85f0714c4cd5b05d5f8354ad54fa1"
-        },
-        {
-          "fromSha256": "2beead369ef0be3909110a7d8344014de9ce9b7c7ec7f01a55d8e87215e402af",
-          "from": "076one-v1.8.16.apk",
-          "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.16-universal-to-v1.8.17-armeabi-v7a.o76p",
-          "size": 10332734,
-          "sha256": "03e5cd98f3c1bc9e759754c343533f3796ff0ecd262572251bddc49ae5a18321"
-        }
-      ]
+      "apk": "076one-v1.8.13-armeabi-v7a.apk",
+      "url": "https://github.com/076one/076one-vpn/releases/download/v1.8.13/076one-v1.8.13-armeabi-v7a.apk",
+      "size": 40732223,
+      "sha256": "febeb89f500a68c115fd624daee58fb9dcc0d431e6a7a9b5f9f52f63b952bddf"
     }
   ],
   "notes": {
-    "fa": "۱.۸.۱۷: Firefox: رفع رد شدن کپچای درست — تأیید Mozilla حالا به سرور توکن هم می‌رسد. مسیر ثابت برای کل مرحلهٔ تأیید (حتی با بازیابی از طریق رله‌ها). در هر تلاش فقط یک کپچا پرسیده می‌شود؛ اگر رد شد «پاسخ رد شد» با دکمهٔ «یک بار دیگر امتحان کن». پنجرهٔ کپچا بزرگ‌تر با تصویر بزرگ‌تر.",
-    "en": "1.8.17: Firefox: fixes correct CAPTCHA answers being rejected — Mozilla's clearance now reaches the token server. One fixed route for the whole verification (also with relay recovery). Only one CAPTCHA per attempt; if rejected, \"Answer rejected\" with a \"Try once more\" button. Bigger CAPTCHA window and image.",
-    "zh": "1.8.17：Firefox：修复正确的验证码被拒绝的问题——Mozilla 的验证现在会传递到令牌服务器。整个验证过程使用固定线路（包括通过中继恢复时）。每次尝试只询问一次验证码；若被拒绝，显示“答案被拒绝”及“再试一次”按钮。更大的验证码窗口和图片。"
+    "fa": "۱.۸.۱۳ (پایدار، بر پایهٔ ۱.۸.۵): دکمهٔ «ساخت حساب فایرفاکس»؛ ثبت‌نام WARP از داخل تونل Firefox (اول با Firefox وصل شوید)؛ کاشی وصل/قطع در منوی بالای گوشی.",
+    "en": "1.8.13 (stable, based on 1.8.5): \"Create Firefox account\" button; WARP registration through the Firefox tunnel (connect Firefox first); Quick Settings tile to connect/disconnect.",
+    "zh": "1.8.13（稳定版，基于 1.8.5）：新增“创建 Firefox 帐户”按钮；通过 Firefox 隧道注册 WARP（先连接 Firefox）；快速设置磁贴一键连接/断开。"
   }
 }
