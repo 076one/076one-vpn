@@ -1,38 +1,79 @@
 {
-  "versionCode": 29,
-  "versionName": "1.8.15",
+  "versionCode": 30,
+  "versionName": "1.8.16",
   "minSdk": 21,
-  "apk": "076one-v1.8.15.apk",
-  "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.15.apk",
-  "size": 97691629,
-  "sha256": "0af0b4e079cc9003271004ab91f2e3185f1ed761b72d40f0d96542e625d8f96b",
+  "apk": "076one-v1.8.16.apk",
+  "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.16.apk",
+  "size": 97695725,
+  "sha256": "2beead369ef0be3909110a7d8344014de9ce9b7c7ec7f01a55d8e87215e402af",
   "signerSha256": "ec956e98caa16d80234dcb3f1e9b8b66fa9e14f8a78f71702142ad0024116ee8",
   "apks": [
     {
       "abi": "universal",
-      "apk": "076one-v1.8.15.apk",
-      "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.15.apk",
-      "size": 97691629,
-      "sha256": "0af0b4e079cc9003271004ab91f2e3185f1ed761b72d40f0d96542e625d8f96b"
+      "apk": "076one-v1.8.16.apk",
+      "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.16.apk",
+      "size": 97695725,
+      "sha256": "2beead369ef0be3909110a7d8344014de9ce9b7c7ec7f01a55d8e87215e402af",
+      "patches": [
+        {
+          "fromSha256": "0af0b4e079cc9003271004ab91f2e3185f1ed761b72d40f0d96542e625d8f96b",
+          "from": "076one-v1.8.15.apk",
+          "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.15-universal-to-v1.8.16-universal.o76p",
+          "size": 20863189,
+          "sha256": "4066ca5aea15b3a2616b1ee1f9bdfb3fb757957d20918ec1cc26eddc1696138c"
+        }
+      ]
     },
     {
       "abi": "arm64-v8a",
-      "apk": "076one-v1.8.15-arm64-v8a.apk",
-      "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.15-arm64-v8a.apk",
-      "size": 49997439,
-      "sha256": "fa10e9edc0ce63475a2d0229be3e0e2910e75333a4985e19b8204221622de595"
+      "apk": "076one-v1.8.16-arm64-v8a.apk",
+      "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.16-arm64-v8a.apk",
+      "size": 50005631,
+      "sha256": "045df102331d20d369b096cab1954c266aa761750013245518449bbef4f2e36f",
+      "patches": [
+        {
+          "fromSha256": "fa10e9edc0ce63475a2d0229be3e0e2910e75333a4985e19b8204221622de595",
+          "from": "076one-v1.8.15-arm64-v8a.apk",
+          "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.15-arm64-v8a-to-v1.8.16-arm64-v8a.o76p",
+          "size": 10750680,
+          "sha256": "a7b8c11a84eab135bfb106fca6d281c5edccc539054203420b6dcbc5891fc707"
+        },
+        {
+          "fromSha256": "0af0b4e079cc9003271004ab91f2e3185f1ed761b72d40f0d96542e625d8f96b",
+          "from": "076one-v1.8.15.apk",
+          "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.15-universal-to-v1.8.16-arm64-v8a.o76p",
+          "size": 10750676,
+          "sha256": "432d0defb4ace5f37e22fbf8383cb93c1e8141e01fda312b8b6e773e077d4df7"
+        }
+      ]
     },
     {
       "abi": "armeabi-v7a",
-      "apk": "076one-v1.8.15-armeabi-v7a.apk",
-      "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.15-armeabi-v7a.apk",
-      "size": 49043081,
-      "sha256": "8690d8a62fb8a3e8c188613cb5f7d9d78dfabd816fb14926726d5fbe3f700284"
+      "apk": "076one-v1.8.16-armeabi-v7a.apk",
+      "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.16-armeabi-v7a.apk",
+      "size": 49051273,
+      "sha256": "b468deecefe59565dc09e2a720be0018f45199dabe4c15e992a54444a0176a52",
+      "patches": [
+        {
+          "fromSha256": "8690d8a62fb8a3e8c188613cb5f7d9d78dfabd816fb14926726d5fbe3f700284",
+          "from": "076one-v1.8.15-armeabi-v7a.apk",
+          "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.15-armeabi-v7a-to-v1.8.16-armeabi-v7a.o76p",
+          "size": 10319188,
+          "sha256": "ae3cefec902da381dfcc75bcbacc033a1e568db47ae6b3285c012286294ade64"
+        },
+        {
+          "fromSha256": "0af0b4e079cc9003271004ab91f2e3185f1ed761b72d40f0d96542e625d8f96b",
+          "from": "076one-v1.8.15.apk",
+          "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.15-universal-to-v1.8.16-armeabi-v7a.o76p",
+          "size": 10319188,
+          "sha256": "ae3cefec902da381dfcc75bcbacc033a1e568db47ae6b3285c012286294ade64"
+        }
+      ]
     }
   ],
   "notes": {
-    "fa": "۱.۸.۱۵: رفع کرش صفحهٔ کانفیگ و پنجره‌های چسباندن. کانفیگ: لینک‌های WireGuard و Hysteria2، برچسب «کانفیگ» وقتی سایفون خاموش است. وارپ+ هنگام عوض کردن حالت دیگر شروع نمی‌شود. Firefox: سهمیهٔ واقعی از سرور Mozilla هر ۱۰ دقیقه. Aether: وسط اسکنِ در حال پیشرفت بسته نمی‌شود و پس از قطع داده، دروازه‌ها را تازه اسکن می‌کند. پل: بررسی سریع پل‌های برتر پیش از اتصال، تعویض پس از ۵ ثانیه، انتخاب بر اساس سرعت، تست همهٔ پروکسی‌های دانلودشده با شمارندهٔ تست‌شده/کل و ادامهٔ تست در پس‌زمینه. اعداد در متن فارسی درست نمایش داده می‌شوند، زمان گزارش‌ها به وقت گوشی. به‌روزرسانی‌های بعدی فقط تغییرات را دانلود می‌کنند.",
-    "en": "1.8.15: fixes the crash on the Config screen and paste dialogs. Config: WireGuard and Hysteria2 links; shows \"Config\" when Psiphon is off. WARP+ no longer starts while switching modes. Firefox: real quota from the Mozilla server every 10 min. Aether: not stopped while its scan is making progress; rescans gateways after a no-data stall. Bridge: quick check of the top bridges before connecting, switch after 5 s, pick by measured speed, tests every downloaded proxy with a tested/total counter and keeps testing in the background. Numbers display correctly in Persian text; log times in phone time. Later updates download only the changes.",
-    "zh": "1.8.15：修复配置页面和粘贴对话框崩溃。配置：支持 WireGuard 和 Hysteria2 链接；关闭 Psiphon 时显示“配置”。切换模式时不再启动 WARP+。Firefox：每 10 分钟从 Mozilla 服务器获取真实流量额度。Aether：扫描有进展时不会被中止；无数据后重新扫描网关。桥接：连接前快速检查最佳桥接，5 秒后切换，按实测速度选择，测试所有下载的代理并显示已测试/总数，后台继续测试。波斯语文本中数字显示正确；日志时间使用手机时间。以后的更新只下载更改部分。"
+    "fa": "۱.۸.۱۶: Firefox: اگر Mozilla هنگام اتصال تصویر تأیید (کپچا) بخواهد، اعلان «Firefox تصویر تأیید می‌خواهد» می‌آید و تا ۱۰ دقیقه منتظر جواب می‌ماند؛ با لغو یا «too many requests» دیگر پشت‌سرهم تلاش نمی‌کند. فاصلهٔ تلاش‌های ناموفق ۱۵ ثانیه تا ۵ دقیقه. پیش از اتصال دوباره صبر برای آماده شدن شبکه. اتصال دوباره خودکار پس از قطع ناگهانی (کد ۱۴۱). اجازهٔ اعلان را بدهید.",
+    "en": "1.8.16: Firefox: when Mozilla asks for an image CAPTCHA while connecting, a notification \"Firefox needs image verification\" opens it and waits up to 10 min; a cancel or \"too many requests\" no longer causes a retry loop. Failed starts back off 15 s to 5 min. Waits for the network before reconnecting. Reconnects automatically after an unexpected exit (code 141). Allow notifications.",
+    "zh": "1.8.16：Firefox：连接时如 Mozilla 要求图片验证码，会弹出通知“Firefox 需要图片验证”，最多等待 10 分钟；取消或“too many requests”时不再连续重试。启动失败的重试间隔为 15 秒至 5 分钟。重连前等待网络就绪。意外退出（代码 141）后自动重连。请允许通知。"
   }
 }
