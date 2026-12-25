@@ -1,79 +1,114 @@
 {
-  "versionCode": 33,
-  "versionName": "1.8.19",
+  "versionCode": 34,
+  "versionName": "1.8.20",
   "minSdk": 21,
-  "apk": "076one-v1.8.19.apk",
-  "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.19.apk",
+  "apk": "076one-v1.8.20.apk",
+  "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.20.apk",
   "size": 98228205,
-  "sha256": "35d3e1986da098a99cecf6e8ffbed1ddf1da327507269034035a8d5afbeb3265",
+  "sha256": "a19d75a6bf3977f33d9420996bd368d2973e3a526c65e04d8dc5cfe2ae9bf770",
   "signerSha256": "ec956e98caa16d80234dcb3f1e9b8b66fa9e14f8a78f71702142ad0024116ee8",
   "apks": [
     {
       "abi": "universal",
-      "apk": "076one-v1.8.19.apk",
-      "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.19.apk",
+      "apk": "076one-v1.8.20.apk",
+      "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.20.apk",
       "size": 98228205,
-      "sha256": "35d3e1986da098a99cecf6e8ffbed1ddf1da327507269034035a8d5afbeb3265",
+      "sha256": "a19d75a6bf3977f33d9420996bd368d2973e3a526c65e04d8dc5cfe2ae9bf770",
       "patches": [
         {
           "fromSha256": "2bb87f07fff7473c83944b9311917b6211dfe4d0004646e34833d47b18784796",
           "from": "076one-v1.8.18.apk",
-          "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.18-universal-to-v1.8.19-universal.o76p",
-          "size": 244749,
-          "sha256": "3580f0c8ffbef450a955f6fdc3b69bb48f57c066296c4b416bb6f967ca0d9d6d"
+          "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.18-universal-to-v1.8.20-universal.o76p",
+          "size": 245058,
+          "sha256": "e31d1666e6da7cf3a86d53f59bdb7e5549d16a7612f7e0986eb11a0ca1d9524d"
+        },
+        {
+          "fromSha256": "35d3e1986da098a99cecf6e8ffbed1ddf1da327507269034035a8d5afbeb3265",
+          "from": "076one-v1.8.19.apk",
+          "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.19-universal-to-v1.8.20-universal.o76p",
+          "size": 244956,
+          "sha256": "7601ceac0639d8a3c8c90273345e94e7169e18a38a0acdc7d4ff1cd7c90d4655"
         }
       ]
     },
     {
       "abi": "arm64-v8a",
-      "apk": "076one-v1.8.19-arm64-v8a.apk",
-      "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.19-arm64-v8a.apk",
+      "apk": "076one-v1.8.20-arm64-v8a.apk",
+      "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.20-arm64-v8a.apk",
       "size": 50144895,
-      "sha256": "92c306804b8f89681a82f0d8feb8335eff81882f4ad0c4a47fe35886bdff76d7",
+      "sha256": "ef8a94b2d8187e19a8c08415f2c1ed47339c60a8db4f2ea0d493b04656ba7428",
       "patches": [
         {
           "fromSha256": "d5bb5a7c8da4013eb2a4275653021115a932530028de39a67475c725a9e506c8",
           "from": "076one-v1.8.18-arm64-v8a.apk",
-          "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.18-arm64-v8a-to-v1.8.19-arm64-v8a.o76p",
-          "size": 244177,
-          "sha256": "4417d0503b21d1640c2fe10d1dd45f33ea486cc66b5fae33ed80132c99fb7c8f"
+          "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.18-arm64-v8a-to-v1.8.20-arm64-v8a.o76p",
+          "size": 244490,
+          "sha256": "44af13f0affafa33b9c9e30ee516b47764343d1f54f02ca94047ffaaf6d5fc74"
         },
         {
           "fromSha256": "2bb87f07fff7473c83944b9311917b6211dfe4d0004646e34833d47b18784796",
           "from": "076one-v1.8.18.apk",
-          "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.18-universal-to-v1.8.19-arm64-v8a.o76p",
-          "size": 244177,
-          "sha256": "4417d0503b21d1640c2fe10d1dd45f33ea486cc66b5fae33ed80132c99fb7c8f"
+          "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.18-universal-to-v1.8.20-arm64-v8a.o76p",
+          "size": 244490,
+          "sha256": "44af13f0affafa33b9c9e30ee516b47764343d1f54f02ca94047ffaaf6d5fc74"
+        },
+        {
+          "fromSha256": "92c306804b8f89681a82f0d8feb8335eff81882f4ad0c4a47fe35886bdff76d7",
+          "from": "076one-v1.8.19-arm64-v8a.apk",
+          "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.19-arm64-v8a-to-v1.8.20-arm64-v8a.o76p",
+          "size": 244446,
+          "sha256": "6f77370103b82fd973515e04c3ed3fd0d27980a622a4154e538c5e2ac539ad60"
+        },
+        {
+          "fromSha256": "35d3e1986da098a99cecf6e8ffbed1ddf1da327507269034035a8d5afbeb3265",
+          "from": "076one-v1.8.19.apk",
+          "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.19-universal-to-v1.8.20-arm64-v8a.o76p",
+          "size": 244446,
+          "sha256": "b48d532ed926cf5b825b0aaee2558d4ad59ce8f5a8d6c16015a75b775a439fd0"
         }
       ]
     },
     {
       "abi": "armeabi-v7a",
-      "apk": "076one-v1.8.19-armeabi-v7a.apk",
-      "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.19-armeabi-v7a.apk",
+      "apk": "076one-v1.8.20-armeabi-v7a.apk",
+      "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.20-armeabi-v7a.apk",
       "size": 49436297,
-      "sha256": "4a907e00112d4581141cfad27b62e26c61ed7f919e0a2ea1458c30e92693b03c",
+      "sha256": "06a809df5c23c4f62e96be4f659f9a0016594a59c421fa2b701393948dd8fdb4",
       "patches": [
         {
           "fromSha256": "0ca0d29f2fd8ffd3b9910ae8c651e41d0d0e6c5b63597d9a6bb514f883d08a42",
           "from": "076one-v1.8.18-armeabi-v7a.apk",
-          "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.18-armeabi-v7a-to-v1.8.19-armeabi-v7a.o76p",
-          "size": 244193,
-          "sha256": "6bae21afe428fe8c6ee8728211da9eae22413ca94dccc908e485611df3f53e8e"
+          "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.18-armeabi-v7a-to-v1.8.20-armeabi-v7a.o76p",
+          "size": 244500,
+          "sha256": "9d5b1a02c10048c47a285bf0907f60fa05d662430a09a95951472224b2ebdd08"
         },
         {
           "fromSha256": "2bb87f07fff7473c83944b9311917b6211dfe4d0004646e34833d47b18784796",
           "from": "076one-v1.8.18.apk",
-          "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.18-universal-to-v1.8.19-armeabi-v7a.o76p",
-          "size": 244194,
-          "sha256": "77010b48b0fa3284b2aa7039a1d563176d99c2e1b746ed7f4b77a801ce134a5c"
+          "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.18-universal-to-v1.8.20-armeabi-v7a.o76p",
+          "size": 244502,
+          "sha256": "12a67d11429402f7c010c4e73ec7020769092574beb7b8568bd275660273da62"
+        },
+        {
+          "fromSha256": "4a907e00112d4581141cfad27b62e26c61ed7f919e0a2ea1458c30e92693b03c",
+          "from": "076one-v1.8.19-armeabi-v7a.apk",
+          "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.19-armeabi-v7a-to-v1.8.20-armeabi-v7a.o76p",
+          "size": 244456,
+          "sha256": "776c3b1aba977e272eb97d23e5125384836f083804cc4b92181e8d9070f88b7d"
+        },
+        {
+          "fromSha256": "35d3e1986da098a99cecf6e8ffbed1ddf1da327507269034035a8d5afbeb3265",
+          "from": "076one-v1.8.19.apk",
+          "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.19-universal-to-v1.8.20-armeabi-v7a.o76p",
+          "size": 244456,
+          "sha256": "776c3b1aba977e272eb97d23e5125384836f083804cc4b92181e8d9070f88b7d"
         }
       ]
     }
   ],
   "notes": {
-    "fa": "۱.۸.۱۹: گزینهٔ «اشتراک پروکسی» در صفحهٔ اصلی حالت Firefox: با تیک زدن، آی‌پی و پورت گوشی نمایش داده می‌شود تا دستگاه‌های همان وای‌فای یا هات‌اسپات (مثل PS5) از تونل Firefox استفاده کنند (پروکسی HTTP و SOCKS5، فقط شبکهٔ محلی). خود اتصال Firefox تغییری نکرده است.",
-    "en": "1.8.19: new «Share proxy» checkbox on the main screen in Firefox mode: when ticked it shows the phone's IP and port so devices on the same Wi-Fi or hotspot (e.g. a PS5) can use the Firefox tunnel (HTTP and SOCKS5 proxy, local network only). The Firefox connection itself is unchanged.",
-    "zh": "1.8.19：Firefox 模式主界面新增“共享代理”选项：勾选后显示手机的 IP 和端口，同一 Wi-Fi 或热点下的设备（如 PS5）即可使用 Firefox 隧道（HTTP 和 SOCKS5 代理，仅限局域网）。Firefox 连接本身未改动。"
+    "fa": "۱.۸.۲۰: کادر «اشتراک پروکسی http» با سوئیچ در صفحهٔ اصلی حالت Firefox؛ با روشن کردن، آی‌پی و پورت گوشی نمایش داده می‌شود تا دستگاه‌های همان وای‌فای یا هات‌اسپات (مثل PS5) از تونل Firefox استفاده کنند. خود اتصال Firefox تغییری نکرده است.",
+    "en": "1.8.20: «Share HTTP proxy» card with a switch on the main screen in Firefox mode; when on it shows the phone's IP and port so devices on the same Wi-Fi or hotspot (e.g. a PS5) can use the Firefox tunnel. The Firefox connection itself is unchanged.",
+    "zh": "1.8.20：Firefox 模式主界面新增带开关的“共享 HTTP 代理”卡片；开启后显示手机的 IP 和端口，同一 Wi-Fi 或热点下的设备（如 PS5）即可使用 Firefox 隧道。Firefox 连接本身未改动。"
   }
 }
