@@ -1,184 +1,219 @@
 {
- "versionCode": 37,
- "versionName": "1.8.23",
+ "versionCode": 38,
+ "versionName": "1.8.24",
  "minSdk": 21,
- "apk": "076one-v1.8.23.apk",
- "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.23.apk",
+ "apk": "076one-v1.8.24.apk",
+ "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.24.apk",
  "size": 98228205,
- "sha256": "fcf9bbe8263f35c91ad856f21567c3ef0b1e6346f1f3a8836ca26236f0f07e43",
+ "sha256": "8f960ec764ef9e0302be10cf9949b8fb7b26bc76e66dcaf0af8253bc79714972",
  "signerSha256": "ec956e98caa16d80234dcb3f1e9b8b66fa9e14f8a78f71702142ad0024116ee8",
  "apks": [
   {
    "abi": "universal",
-   "apk": "076one-v1.8.23.apk",
-   "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.23.apk",
+   "apk": "076one-v1.8.24.apk",
+   "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.24.apk",
    "size": 98228205,
-   "sha256": "fcf9bbe8263f35c91ad856f21567c3ef0b1e6346f1f3a8836ca26236f0f07e43",
+   "sha256": "8f960ec764ef9e0302be10cf9949b8fb7b26bc76e66dcaf0af8253bc79714972",
    "patches": [
     {
      "fromSha256": "2bb87f07fff7473c83944b9311917b6211dfe4d0004646e34833d47b18784796",
      "from": "076one-v1.8.18.apk",
-     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.18-universal-to-v1.8.23-universal.o76p",
-     "size": 245852,
-     "sha256": "1da1c50d2f249bf7f5503dc0dbf56ddf489329b366927841e0a8e2d05e260da8"
+     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.18-universal-to-v1.8.24-universal.o76p",
+     "size": 246234,
+     "sha256": "b5e7f08515bbdb6f5a44dbb05704881a401c1c51673ef522d9e30a40f495400d"
     },
     {
      "fromSha256": "a19d75a6bf3977f33d9420996bd368d2973e3a526c65e04d8dc5cfe2ae9bf770",
      "from": "076one-v1.8.20.apk",
-     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.20-universal-to-v1.8.23-universal.o76p",
-     "size": 245784,
-     "sha256": "16ce12725f4cc192995356d766d55b32b0522e2b711c7325342c87495b6ae128"
+     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.20-universal-to-v1.8.24-universal.o76p",
+     "size": 246369,
+     "sha256": "d81a82a20c999a1f8e9335e8333df800102ad123b83f741e8eaec94179f3a3bf"
     },
     {
      "fromSha256": "f27f8d02d7ff94b5afc3af9fe6f64ee89adcd8531a259b79de0afb4560b65a28",
      "from": "076one-v1.8.21.apk",
-     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.21-universal-to-v1.8.23-universal.o76p",
-     "size": 245776,
-     "sha256": "0fb3e972a6ad432cf86074567f4098bc8efcb6e1247b7778a1214cfa9b400140"
+     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.21-universal-to-v1.8.24-universal.o76p",
+     "size": 246159,
+     "sha256": "a9b77fa4e8ff750c6996b3046a1dbe1e081191114e83a3cd4ba4b8dd960a4ecc"
     },
     {
      "fromSha256": "c493b0e645a3e9d1e4259eb1e0ea9506740ba89144a6a04e8da3798d79e78af6",
      "from": "076one-v1.8.22.apk",
-     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.22-universal-to-v1.8.23-universal.o76p",
-     "size": 245776,
-     "sha256": "1e9806aa7d29444c3b7eb2a8bcd05fbb0718f7c31664989cd5f24856efeb2161"
+     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.22-universal-to-v1.8.24-universal.o76p",
+     "size": 246159,
+     "sha256": "8fb387996b44f47ec7413d4370dc101b234de15fe8b71d75d4b6e3bc38c078dc"
+    },
+    {
+     "fromSha256": "fcf9bbe8263f35c91ad856f21567c3ef0b1e6346f1f3a8836ca26236f0f07e43",
+     "from": "076one-v1.8.23.apk",
+     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.23-universal-to-v1.8.24-universal.o76p",
+     "size": 246258,
+     "sha256": "12e088137c1675e9838aa9c3e47e9404b935035d64bd198c60dd9800087049a5"
     }
    ]
   },
   {
    "abi": "arm64-v8a",
-   "apk": "076one-v1.8.23-arm64-v8a.apk",
-   "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.23-arm64-v8a.apk",
+   "apk": "076one-v1.8.24-arm64-v8a.apk",
+   "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.24-arm64-v8a.apk",
    "size": 50144895,
-   "sha256": "db0350087d868fa0dc5720508b7c7330487c94791a9f2a7335a3324855ed0d7b",
+   "sha256": "718dbd58f6db42797313a2757e8e0083861dbec45f338d4f2569f298d885f146",
    "patches": [
     {
      "fromSha256": "d5bb5a7c8da4013eb2a4275653021115a932530028de39a67475c725a9e506c8",
      "from": "076one-v1.8.18-arm64-v8a.apk",
-     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.18-arm64-v8a-to-v1.8.23-arm64-v8a.o76p",
-     "size": 245281,
-     "sha256": "fb6231fe90232508eb8fe9014f4afc49fee04e53929dcf37a7f1c48eeea266b0"
+     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.18-arm64-v8a-to-v1.8.24-arm64-v8a.o76p",
+     "size": 245723,
+     "sha256": "72a2a26a9900a4cceaf4f5b45eb533a8d13791f3c5e5554b58aa9568be18faee"
     },
     {
      "fromSha256": "2bb87f07fff7473c83944b9311917b6211dfe4d0004646e34833d47b18784796",
      "from": "076one-v1.8.18.apk",
-     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.18-universal-to-v1.8.23-arm64-v8a.o76p",
-     "size": 245281,
-     "sha256": "fb6231fe90232508eb8fe9014f4afc49fee04e53929dcf37a7f1c48eeea266b0"
+     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.18-universal-to-v1.8.24-arm64-v8a.o76p",
+     "size": 245723,
+     "sha256": "72a2a26a9900a4cceaf4f5b45eb533a8d13791f3c5e5554b58aa9568be18faee"
     },
     {
      "fromSha256": "ef8a94b2d8187e19a8c08415f2c1ed47339c60a8db4f2ea0d493b04656ba7428",
      "from": "076one-v1.8.20-arm64-v8a.apk",
-     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.20-arm64-v8a-to-v1.8.23-arm64-v8a.o76p",
-     "size": 245269,
-     "sha256": "ce9a92917dffeb3b133c75a11c6a0827a6f40e755c5612508104b8efa6d3802e"
+     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.20-arm64-v8a-to-v1.8.24-arm64-v8a.o76p",
+     "size": 245804,
+     "sha256": "fefbb0de812400bff1f84ba317ce47523b602190edc75a143b97bb129d2d5446"
     },
     {
      "fromSha256": "a19d75a6bf3977f33d9420996bd368d2973e3a526c65e04d8dc5cfe2ae9bf770",
      "from": "076one-v1.8.20.apk",
-     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.20-universal-to-v1.8.23-arm64-v8a.o76p",
-     "size": 245269,
-     "sha256": "a02018d1b2755ba3e7937e54937ab1db0fd5f2542901ce62c808670f9640e18f"
+     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.20-universal-to-v1.8.24-arm64-v8a.o76p",
+     "size": 245807,
+     "sha256": "3a50b0c7bb905454ef66f1c641781db355e90cacb8040741c24b651db78d77c0"
     },
     {
      "fromSha256": "d03d92e37fd1b92a3d2b2acc8fd5c373b891763077d2d90339d137bb3da25861",
      "from": "076one-v1.8.21-arm64-v8a.apk",
-     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.21-arm64-v8a-to-v1.8.23-arm64-v8a.o76p",
-     "size": 245206,
-     "sha256": "c03581075bfddc4633a4892bc33f4d5b5487ac8a8c42a9321fcb2100c300da03"
+     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.21-arm64-v8a-to-v1.8.24-arm64-v8a.o76p",
+     "size": 245649,
+     "sha256": "cf350f49949c346399979cce9f420bc91c40b905ee7956a76de86ca2a0012272"
     },
     {
      "fromSha256": "f27f8d02d7ff94b5afc3af9fe6f64ee89adcd8531a259b79de0afb4560b65a28",
      "from": "076one-v1.8.21.apk",
-     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.21-universal-to-v1.8.23-arm64-v8a.o76p",
-     "size": 245206,
-     "sha256": "c03581075bfddc4633a4892bc33f4d5b5487ac8a8c42a9321fcb2100c300da03"
+     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.21-universal-to-v1.8.24-arm64-v8a.o76p",
+     "size": 245649,
+     "sha256": "cf350f49949c346399979cce9f420bc91c40b905ee7956a76de86ca2a0012272"
     },
     {
      "fromSha256": "b4dd2b66566a0f5a3f6c13eac713a0b3e89177dd53192c12937d8c424df549d6",
      "from": "076one-v1.8.22-arm64-v8a.apk",
-     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.22-arm64-v8a-to-v1.8.23-arm64-v8a.o76p",
-     "size": 245206,
-     "sha256": "74bced4c806119f291813f519d697041a2209128779519ac9620f94f8907d7e8"
+     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.22-arm64-v8a-to-v1.8.24-arm64-v8a.o76p",
+     "size": 245649,
+     "sha256": "41ad70b195ece8f5d680de7ba3a4cad45b15f309e146945e7cc0975d01a0c3e1"
     },
     {
      "fromSha256": "c493b0e645a3e9d1e4259eb1e0ea9506740ba89144a6a04e8da3798d79e78af6",
      "from": "076one-v1.8.22.apk",
-     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.22-universal-to-v1.8.23-arm64-v8a.o76p",
-     "size": 245206,
-     "sha256": "74bced4c806119f291813f519d697041a2209128779519ac9620f94f8907d7e8"
+     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.22-universal-to-v1.8.24-arm64-v8a.o76p",
+     "size": 245649,
+     "sha256": "41ad70b195ece8f5d680de7ba3a4cad45b15f309e146945e7cc0975d01a0c3e1"
+    },
+    {
+     "fromSha256": "db0350087d868fa0dc5720508b7c7330487c94791a9f2a7335a3324855ed0d7b",
+     "from": "076one-v1.8.23-arm64-v8a.apk",
+     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.23-arm64-v8a-to-v1.8.24-arm64-v8a.o76p",
+     "size": 245694,
+     "sha256": "f5e97e8dd56b8a5f756b0c99c322ef9386dfa1c3cb88f5ba425cf0636e003b88"
+    },
+    {
+     "fromSha256": "fcf9bbe8263f35c91ad856f21567c3ef0b1e6346f1f3a8836ca26236f0f07e43",
+     "from": "076one-v1.8.23.apk",
+     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.23-universal-to-v1.8.24-arm64-v8a.o76p",
+     "size": 245696,
+     "sha256": "71ea59080920ba3c562d4ec6b0207720502cab95d684b93367524422d4063420"
     }
    ]
   },
   {
    "abi": "armeabi-v7a",
-   "apk": "076one-v1.8.23-armeabi-v7a.apk",
-   "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.23-armeabi-v7a.apk",
+   "apk": "076one-v1.8.24-armeabi-v7a.apk",
+   "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.24-armeabi-v7a.apk",
    "size": 49436297,
-   "sha256": "5f1433640cfc288afb8c6ee209ed7f5ff7e9b3e4afb2450938424d5b830b5946",
+   "sha256": "00e28c222359f6fecefca24ba739ef301896d920d5d781debd704256411a3678",
    "patches": [
     {
      "fromSha256": "0ca0d29f2fd8ffd3b9910ae8c651e41d0d0e6c5b63597d9a6bb514f883d08a42",
      "from": "076one-v1.8.18-armeabi-v7a.apk",
-     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.18-armeabi-v7a-to-v1.8.23-armeabi-v7a.o76p",
-     "size": 245289,
-     "sha256": "35ab33c6d622ee6db6b4d5dee4bfcbafc08e8988dd80962bdc01b4611751f327"
+     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.18-armeabi-v7a-to-v1.8.24-armeabi-v7a.o76p",
+     "size": 245725,
+     "sha256": "96b6a8a6836cfedf94fa0808efb20cc11624d636f06a2297af6337b8aa640efa"
     },
     {
      "fromSha256": "2bb87f07fff7473c83944b9311917b6211dfe4d0004646e34833d47b18784796",
      "from": "076one-v1.8.18.apk",
-     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.18-universal-to-v1.8.23-armeabi-v7a.o76p",
-     "size": 245291,
-     "sha256": "0757129c01950e38cf633bb103742566480360d10bc2b5117a196af61e1ebfed"
+     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.18-universal-to-v1.8.24-armeabi-v7a.o76p",
+     "size": 245725,
+     "sha256": "a308ac08355ad6693a86810a3d3945f336ee1ad59ee36daf2cd316dfb1859c9e"
     },
     {
      "fromSha256": "06a809df5c23c4f62e96be4f659f9a0016594a59c421fa2b701393948dd8fdb4",
      "from": "076one-v1.8.20-armeabi-v7a.apk",
-     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.20-armeabi-v7a-to-v1.8.23-armeabi-v7a.o76p",
-     "size": 245276,
-     "sha256": "6d3f6850e9a7afe38065fb0a83628ce6e69559d1df7a9bc716aa2f25c8238321"
+     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.20-armeabi-v7a-to-v1.8.24-armeabi-v7a.o76p",
+     "size": 245806,
+     "sha256": "a285ae69ac434f1001b81a10e6bf654728b71d4b981768bca5fb702ccb95b331"
     },
     {
      "fromSha256": "a19d75a6bf3977f33d9420996bd368d2973e3a526c65e04d8dc5cfe2ae9bf770",
      "from": "076one-v1.8.20.apk",
-     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.20-universal-to-v1.8.23-armeabi-v7a.o76p",
-     "size": 245276,
-     "sha256": "6d3f6850e9a7afe38065fb0a83628ce6e69559d1df7a9bc716aa2f25c8238321"
+     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.20-universal-to-v1.8.24-armeabi-v7a.o76p",
+     "size": 245806,
+     "sha256": "a285ae69ac434f1001b81a10e6bf654728b71d4b981768bca5fb702ccb95b331"
     },
     {
      "fromSha256": "2a7c5fc487ba1d6d4827e8d1b7145b85dbf44eae840821770e3f5547fee3a6a9",
      "from": "076one-v1.8.21-armeabi-v7a.apk",
-     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.21-armeabi-v7a-to-v1.8.23-armeabi-v7a.o76p",
-     "size": 245212,
-     "sha256": "481c2821a3fac155ca22aae52d415dd151baa04dd2394682eceafa028661f696"
+     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.21-armeabi-v7a-to-v1.8.24-armeabi-v7a.o76p",
+     "size": 245650,
+     "sha256": "861764d0f85769b67beab59036edcf202eb4870b35e9539318fc2471e17b7c1b"
     },
     {
      "fromSha256": "f27f8d02d7ff94b5afc3af9fe6f64ee89adcd8531a259b79de0afb4560b65a28",
      "from": "076one-v1.8.21.apk",
-     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.21-universal-to-v1.8.23-armeabi-v7a.o76p",
-     "size": 245213,
-     "sha256": "283bcb8c6350d1bf57706cdf6dda494e30f9111e54ff37bef5d9931f771635ce"
+     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.21-universal-to-v1.8.24-armeabi-v7a.o76p",
+     "size": 245651,
+     "sha256": "91d6590a5b0b28441bae8727ff1d2e83a5b1373ae8ed186f9b6e3127c49f649d"
     },
     {
      "fromSha256": "ef1e10658e6dc8cd66c07271cd46883983fb7c62202e70d8e724b2e40c72f3dd",
      "from": "076one-v1.8.22-armeabi-v7a.apk",
-     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.22-armeabi-v7a-to-v1.8.23-armeabi-v7a.o76p",
-     "size": 245212,
-     "sha256": "71e4e931869f1cc329f9fd92ad7e52100a52e3e6a03bffaa65833f000f8f8942"
+     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.22-armeabi-v7a-to-v1.8.24-armeabi-v7a.o76p",
+     "size": 245650,
+     "sha256": "0281c10c1a189ce78ecdc202398ed2ebc532c7094dce6c48119c7016ebd697cb"
     },
     {
      "fromSha256": "c493b0e645a3e9d1e4259eb1e0ea9506740ba89144a6a04e8da3798d79e78af6",
      "from": "076one-v1.8.22.apk",
-     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.22-universal-to-v1.8.23-armeabi-v7a.o76p",
-     "size": 245214,
-     "sha256": "af06555c419f66e7b16b0a26c004e344fcdfd0eb0980a83782d74dd850cf1b10"
+     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.22-universal-to-v1.8.24-armeabi-v7a.o76p",
+     "size": 245651,
+     "sha256": "3933112c68a0c9a939950c1202e7efa025b18fadf5b4e3ea0233f0421999789d"
+    },
+    {
+     "fromSha256": "5f1433640cfc288afb8c6ee209ed7f5ff7e9b3e4afb2450938424d5b830b5946",
+     "from": "076one-v1.8.23-armeabi-v7a.apk",
+     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.23-armeabi-v7a-to-v1.8.24-armeabi-v7a.o76p",
+     "size": 245695,
+     "sha256": "d6f5fb33b347b2d05b22bbd89ca3fade537d19d34aec761c6520591fbe8af1fe"
+    },
+    {
+     "fromSha256": "fcf9bbe8263f35c91ad856f21567c3ef0b1e6346f1f3a8836ca26236f0f07e43",
+     "from": "076one-v1.8.23.apk",
+     "url": "https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.23-universal-to-v1.8.24-armeabi-v7a.o76p",
+     "size": 245695,
+     "sha256": "d6f5fb33b347b2d05b22bbd89ca3fade537d19d34aec761c6520591fbe8af1fe"
     }
    ]
   }
  ],
  "notes": {
-  "fa": "۱.۸.۲۳: تغییر زبان (English / 中文) دوباره کار می‌کند؛ از ۱.۸.۲۰ همیشه فارسی می‌ماند.",
-  "en": "1.8.23: Language switching (English / 中文) works again; since 1.8.20 the app stayed in Persian.",
-  "zh": "1.8.23：语言切换（English / 中文）恢复正常；自 1.8.20 起应用一直停留在波斯语。"
+  "fa": "۱.۸.۲۴: در بخش کانفیگ دکمهٔ «همه» (سطل آشغال) برگشت تا همهٔ کانفیگ‌ها با یک تأیید پاک شوند؛ دکمهٔ «غیرفعال» فقط کانفیگ‌های ناموفق را پاک می‌کند.",
+  "en": "1.8.24: Config screen: the trash «All» button is back to remove every config (with confirmation); «Inactive» removes only failed configs.",
+  "zh": "1.8.24：配置页面恢复了「全部」删除按钮（需确认）；「失效」只删除测试失败的配置。"
  }
 }
