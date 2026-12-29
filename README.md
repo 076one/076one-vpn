@@ -4,13 +4,13 @@
 WARP MASQUE · Aether · Firefox (Mozilla) · Psiphon · Xray configs · Proxy bridges · WARP+<br>
 <a href="https://github.com/076one/076one-vpn/releases/latest">Download latest release</a></p>
 
-## دانلود / Download — v1.8.26
+## دانلود / Download — v1.8.27
 
 | فایل / File | برای / For | SHA-256 |
 |---|---|---|
-| [076one-v1.8.26-arm64-v8a.apk](https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.26-arm64-v8a.apk) | بیشتر گوشی‌ها / most phones (64-bit) | `d63734d617ce482d3dfcacc1ca2578fa0bd04042ffff7087446d985c78db79fc` |
-| [076one-v1.8.26-armeabi-v7a.apk](https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.26-armeabi-v7a.apk) | گوشی‌های قدیمی ۳۲ بیتی / older 32-bit phones | `cc435ccfcb8c851606a4f547ffd1e614a46c837dd2c2e4e93bc87eb9b386c68d` |
-| [076one-v1.8.26.apk](https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.26.apk) | همه / universal | `71537db274fd312beb2446404b5151289fca3bec6f4f0b7e24e42224aa7f5b3d` |
+| [076one-v1.8.27-arm64-v8a.apk](https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.27-arm64-v8a.apk) | بیشتر گوشی‌ها / most phones (64-bit) | `4bf0ec6de0baaa0ab323b5f06f7fc6033ea6d1dd5cb0876a9da798f6ca4ec4b1` |
+| [076one-v1.8.27-armeabi-v7a.apk](https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.27-armeabi-v7a.apk) | گوشی‌های قدیمی ۳۲ بیتی / older 32-bit phones | `ba3e2ff26af8a435475c96141c35a49a2f6056110e54f189d4c49080d047d819` |
+| [076one-v1.8.27.apk](https://github.com/076one/076one-vpn/raw/main/release/076one-v1.8.27.apk) | همه / universal | `fef3afc030b9d42b4374c0408e93f1399479e1946912f2ffc5feeaea6681c042` |
 
 Android 5.0+ · in-app updater (`release/latest.json`) · signing certificate SHA-256 `ec956e98caa16d80234dcb3f1e9b8b66fa9e14f8a78f71702142ad0024116ee8`.
 All versions: [Releases](https://github.com/076one/076one-vpn/releases).
