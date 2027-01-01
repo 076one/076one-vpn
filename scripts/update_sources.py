@@ -2,13 +2,15 @@
 """Rebuilds release/sources.json for 076one: public V2Ray/Xray config sources on GitHub, ranked by stars.
 A source is kept when its file answers, holds >= 20 vless/vmess/trojan/ss/hysteria2 links, is <= 5 MB and its
 repository was updated in the last 14 days. Top 30 by stars (at most 2 files per repository). Ticked by default:
-the 9 most-starred sources of <= 500 KB. Runs daily in GitHub Actions (GITHUB_TOKEN) or by hand."""
+the 9 most-starred sources of <= 500 KB. Each source also gets "protocols" (vless / ss / hy2 / vmess / trojan link
+counts; http/https/socks proxy lines are ignored) and "tls" (vless/trojan links with TLS or Reality), which the app
+(v1.8.29+) shows and ranks by. Runs daily in GitHub Actions (GITHUB_TOKEN) or by hand."""
 import base64, datetime, json, os, re, sys, urllib.request
 
 TOKEN = os.environ.get('GITHUB_TOKEN', '')
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, '..', 'release', 'sources.json')
-LINK = re.compile(r'^(vless|vmess|trojan|ss|hysteria2|hy2)://', re.M)
+LINK = re.compile(r'^(vless|vmess|trojan|ss|hysteria2|hy2)://', re.M | re.I)
 QUERIES = ['v2ray config subscription', 'vless configs', 'v2ray collector', 'free v2ray sub',
            'telegram configs collector', 'vpn configs subscription']
 NOW = datetime.datetime.now(datetime.timezone.utc)
@@ -24,12 +26,34 @@ def http(url, api=False, limit=6_000_000):
 def api(path):
     return json.loads(http('https://api.github.com' + path, api=True))
 
-def count(data):
+def text(data):
     t = data.decode('utf-8', 'ignore')
     if not LINK.search(t):
         try: t = base64.b64decode(re.sub(r'\s', '', t) + '===').decode('utf-8', 'ignore')
-        except Exception: return 0
-    return len(LINK.findall(t))
+        except Exception: return ''
+    return t
+
+def count(data):
+    return len(LINK.findall(text(data)))
+
+PROTO = {'vless': 'vless', 'vmess': 'vmess', 'trojan': 'trojan', 'ss': 'ss', 'hysteria2': 'hy2', 'hy2': 'hy2'}
+SEC = re.compile(r'[?&]security=([a-z]+)', re.I)
+
+def protocols(data):
+    """per-protocol link counts (vless, ss, hy2, vmess, trojan; http/https/socks proxy lines are ignored) and tls =
+    vless/trojan links with security=tls or reality (trojan without a security parameter is TLS by default)."""
+    c = {'vless': 0, 'ss': 0, 'hy2': 0, 'vmess': 0, 'trojan': 0}
+    tls = 0
+    for line in text(data).splitlines():
+        m = LINK.match(line.strip())
+        if not m: continue
+        k = PROTO[m.group(1).lower()]
+        c[k] += 1
+        if k in ('vless', 'trojan'):
+            sm = SEC.search(line.split('#', 1)[0])
+            sec = sm.group(1).lower() if sm else ('tls' if k == 'trojan' else 'none')
+            if sec in ('tls', 'reality'): tls += 1
+    return c, tls
 
 def check(repo, br, path):
     raw = f'https://raw.githubusercontent.com/{repo}/{br}/{path}'
@@ -38,7 +62,8 @@ def check(repo, br, path):
     if len(d) > 5_000_000: return None
     n = count(d)
     if n < 20: return None
-    return {'raw': raw, 'mirror': f'https://cdn.jsdelivr.net/gh/{repo}@{br}/{path}', 'bytes': len(d), 'configs': n, 'path': path}
+    pc, tls = protocols(d)
+    return {'protocols': pc, 'tls': tls, 'raw': raw, 'mirror': f'https://cdn.jsdelivr.net/gh/{repo}@{br}/{path}', 'bytes': len(d), 'configs': n, 'path': path}
 
 def pick_file(repo, br):
     try: tree = api(f'/repos/{repo}/git/trees/{br}?recursive=1').get('tree', [])
@@ -109,7 +134,8 @@ def main():
         default = r['bytes'] <= 500 * 1024 and on < 9
         if default: on += 1
         out.append({'name': name, 'repo': r['repo'], 'stars': r['stars'], 'pushed': r['pushed'], 'size': size,
-                    'bytes': r['bytes'], 'configs': r['configs'], 'raw': r['raw'], 'mirror': r['mirror'],
+                    'bytes': r['bytes'], 'configs': r['configs'], 'protocols': r['protocols'], 'tls': r['tls'],
+                    'raw': r['raw'], 'mirror': r['mirror'],
                     'max': min(r['configs'], 500), 'on': default})
     if len(out) < 10:
         print('only', len(out), 'sources; keeping the old file', file=sys.stderr); sys.exit(1)
